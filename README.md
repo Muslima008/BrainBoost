@@ -91,7 +91,17 @@ Actual results depend on the student's answers.
 
 ## 8. Screenshots
 
-Screenshots demonstrating the main menu, diagnostic test, performance feedback, and saved results will be included in the `screenshots/` directory.
+### Main Menu
+![BrainBoost Main Menu](screenshots/01-main-menu.png)
+
+### About BrainBoost
+![About Section](screenshots/02-about-section.png)
+
+### Diagnostic Test Results
+![Diagnostic Results](screenshots/03-diagnostic-results.png)
+
+### Saved Results
+![Saved Results](screenshots/04-saved-results.png)
 
 ## 9. Academic Integrity and AI Assistance
 
