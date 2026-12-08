@@ -260,8 +260,7 @@ void conductQuiz(const string& studentName) {
     }
 
     // Save student results to a local text file.
-    ofstream file("brainboost_results.txt", ios::app);
-
+    ofstream file("results/brainboost_results.txt", ios::app);
     if (file.is_open()) {
         file << "Student: " << studentName
              << " | Score: " << totalCorrect

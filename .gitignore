@@ -1,4 +1,15 @@
+# Compiled programs
 brainboost
-.DS_Store
+/BrainBoost
 *.o
 *.out
+
+# Personal test results
+/brainboost_results.txt
+/results/*.txt
+
+# macOS files
+.DS_Store
+
+# Keep the results folder in GitHub
+!/results/.gitkeep
